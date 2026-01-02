@@ -1,0 +1,40 @@
+# Binaries
+ratelimiter
+*.exe
+*.dll
+*.so
+*.dylib
+
+# Build output
+build/
+dist/
+
+# Go
+go.work
+go.work.sum
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Logs
+*.log
+build.log
+
+# Environment
+.env
+.env.local
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Test coverage
+coverage.out
+coverage.html
+
+# Temporary files
+*.tmp
+*.bak
